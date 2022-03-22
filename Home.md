@@ -1,4 +1,4 @@
-# Welcome to the tydids-p2p wiki!
+# Welcome to the TyDIDs-p2p wiki!
 
 **A consensus driven decentralized data governance framework.**
 
