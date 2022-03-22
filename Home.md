@@ -13,6 +13,6 @@
 
 ## Cookbook
 ### Basics
-- [Use in Browser]
+- [[Use in Browser]]
 
 
