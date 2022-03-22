@@ -14,5 +14,6 @@
 ## Cookbook
 ### Basics
 - [[Use in Browser]]
+- [[Subscribe to Data]]
 
 
